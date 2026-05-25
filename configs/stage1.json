@@ -1,0 +1,18 @@
+{
+  "dataset": "data/synthetic_updates.jsonl",
+  "output": "results/baseline_metrics.json",
+  "methods": [
+    "append_only",
+    "latest_only",
+    "versioned"
+  ],
+  "metrics": [
+    "accuracy",
+    "current_accuracy",
+    "as_of_accuracy",
+    "stale_rate",
+    "active_memories",
+    "total_memories",
+    "scenario_metrics"
+  ]
+}

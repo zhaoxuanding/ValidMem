@@ -1,0 +1,596 @@
+{
+  "state_result_files": [
+    "results\\controlled_stage1_mixed_seed31_n90_rule.json",
+    "results\\controlled_stage1_mixed_seed37_n90_rule.json",
+    "results\\controlled_stage1_mixed_seed43_n90_rule.json"
+  ],
+  "structured_result_files": [
+    "results\\controlled_stage1_mixed_seed31_n90_structured_baselines.json",
+    "results\\controlled_stage1_mixed_seed37_n90_structured_baselines.json",
+    "results\\controlled_stage1_mixed_seed43_n90_structured_baselines.json"
+  ],
+  "state_methods": [
+    {
+      "method": "amem_vvm_basic",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.7777777777777778,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 0.6363636363636364,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 1.0,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.08518518518518518,
+      "stale_rate_std": 0.008486251286955258,
+      "active_memories_mean": 70.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 190.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.8888888888888888,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 0.8181818181818182,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 1.0,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0,
+      "active_memories_mean": 70.0,
+      "total_memories_mean": 170.0,
+      "official_memories_mean": 190.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.8888888888888888,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 0.8181818181818182,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 1.0,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.08518518518518518,
+      "stale_rate_std": 0.008486251286955258,
+      "active_memories_mean": 90.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 190.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 1.0,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 1.0,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0,
+      "active_memories_mean": 90.0,
+      "total_memories_mean": 170.0,
+      "official_memories_mean": 190.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.6074074074074075,
+      "accuracy_std": 0.01697250257391052,
+      "current_accuracy_mean": 0.7181818181818181,
+      "current_accuracy_std": 0.018181818181818188,
+      "as_of_accuracy_mean": 0.43333333333333335,
+      "as_of_accuracy_std": 0.016495721976846425,
+      "stale_rate_mean": 0.1685185185185185,
+      "stale_rate_std": 0.01398117488013101,
+      "active_memories_mean": 70.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 190.0
+    }
+  ],
+  "structured_methods": [
+    {
+      "method": "append_only",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.6666666666666666,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 0.5454545454545454,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 0.8571428571428571,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.3333333333333333,
+      "stale_rate_std": 0.0,
+      "active_memories_mean": 190.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 0.0
+    },
+    {
+      "method": "latest_only",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 0.6666666666666666,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 1.0,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 0.14285714285714285,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0,
+      "active_memories_mean": 90.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 0.0
+    },
+    {
+      "method": "versioned",
+      "runs": 3,
+      "queries_mean": 180.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "current_accuracy_mean": 1.0,
+      "current_accuracy_std": 0.0,
+      "as_of_accuracy_mean": 1.0,
+      "as_of_accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0,
+      "active_memories_mean": 90.0,
+      "total_memories_mean": 190.0,
+      "official_memories_mean": 0.0
+    }
+  ],
+  "state_scenarios": [
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "direct_update",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "explicit_correction",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "multi_update",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "noop_temporary",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 0.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.5333333333333333,
+      "stale_rate_std": 0.15275252316519464
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "noop_uncertain",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 0.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 1.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "revoke",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "scoped_coexist",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.5,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "scoped_revoke",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 0.6666666666666666,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_basic",
+      "scenario": "stable",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "direct_update",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "explicit_correction",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "multi_update",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "noop_temporary",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "noop_uncertain",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "revoke",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "scoped_coexist",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.5,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "scoped_revoke",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 0.6666666666666666,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_noop",
+      "scenario": "stable",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "direct_update",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "explicit_correction",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "multi_update",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "noop_temporary",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 0.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.5333333333333333,
+      "stale_rate_std": 0.15275252316519464
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "noop_uncertain",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 0.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 1.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "revoke",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "scoped_coexist",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "scoped_revoke",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped",
+      "scenario": "stable",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "direct_update",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "explicit_correction",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "multi_update",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "noop_temporary",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "noop_uncertain",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "revoke",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "scoped_coexist",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "scoped_revoke",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "amem_vvm_scoped_noop",
+      "scenario": "stable",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "direct_update",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.3666666666666667,
+      "accuracy_std": 0.07637626158259735,
+      "stale_rate_mean": 0.3833333333333333,
+      "stale_rate_std": 0.028867513459481315
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "explicit_correction",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.5,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.5,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "multi_update",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 0.3111111111111111,
+      "accuracy_std": 0.05091750772173154,
+      "stale_rate_mean": 0.37777777777777777,
+      "stale_rate_std": 0.08388704928078612
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "noop_temporary",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "noop_uncertain",
+      "runs": 3,
+      "queries_mean": 10.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "revoke",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.43333333333333335,
+      "accuracy_std": 0.028867513459481284,
+      "stale_rate_mean": 0.06666666666666667,
+      "stale_rate_std": 0.02886751345948129
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "scoped_coexist",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 0.7333333333333334,
+      "accuracy_std": 0.028867513459481315,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "scoped_revoke",
+      "runs": 3,
+      "queries_mean": 30.0,
+      "accuracy_mean": 0.6444444444444444,
+      "accuracy_std": 0.01924500897298752,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    },
+    {
+      "method": "official_amem_raw_basic",
+      "scenario": "stable",
+      "runs": 3,
+      "queries_mean": 20.0,
+      "accuracy_mean": 1.0,
+      "accuracy_std": 0.0,
+      "stale_rate_mean": 0.0,
+      "stale_rate_std": 0.0
+    }
+  ]
+}

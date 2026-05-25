@@ -1,0 +1,103 @@
+{
+  "inputs": [
+    "data\\controlled_stage1_mixed_seed31_n180.jsonl",
+    "data\\controlled_stage1_mixed_seed37_n180.jsonl",
+    "data\\controlled_stage1_mixed_seed43_n180.jsonl",
+    "data\\controlled_stage1_mixed_seed47_n180.jsonl",
+    "data\\controlled_stage1_mixed_seed53_n180.jsonl",
+    "data\\validity_graph_dependency_seed71.jsonl",
+    "data\\validity_graph_dependency_seed73.jsonl",
+    "data\\validity_graph_dependency_seed79.jsonl",
+    "data\\validity_graph_dependency_seed83.jsonl",
+    "data\\validity_graph_dependency_seed89.jsonl"
+  ],
+  "cases": 1260,
+  "events": 3040,
+  "queries": 2640,
+  "repeats": 50,
+  "notes": [
+    "Measures deterministic adapter state logic only; no A-MEM retrieval, reader, or LLM calls are included.",
+    "All listed adapter methods add zero write-time LLM calls.",
+    "Use these numbers as algorithmic overhead evidence, not as full pipeline latency."
+  ],
+  "methods": [
+    {
+      "method": "latest_only",
+      "ingest_ms_mean": 1.742766,
+      "ingest_ms_std": 0.2355027402048647,
+      "query_ms_mean": 0.461532,
+      "query_ms_std": 0.11485472813950674,
+      "ingest_us_per_event": 0.5732782894736842,
+      "query_us_per_query": 0.17482272727272727,
+      "active_memories_mean": 1560,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 2120,
+      "write_time_llm_calls": 0
+    },
+    {
+      "method": "versioned_vvm",
+      "ingest_ms_mean": 2.359266,
+      "ingest_ms_std": 0.7192317664313778,
+      "query_ms_mean": 1.425732,
+      "query_ms_std": 0.24728979472675375,
+      "ingest_us_per_event": 0.7760743421052632,
+      "query_us_per_query": 0.54005,
+      "active_memories_mean": 1560,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 2380,
+      "write_time_llm_calls": 0
+    },
+    {
+      "method": "vpg_no_derived_edges",
+      "ingest_ms_mean": 3.542706,
+      "ingest_ms_std": 0.8290467635567972,
+      "query_ms_mean": 1.42586,
+      "query_ms_std": 0.16124385259599822,
+      "ingest_us_per_event": 1.1653638157894737,
+      "query_us_per_query": 0.5400984848484848,
+      "active_memories_mean": 1440,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 2260,
+      "write_time_llm_calls": 0
+    },
+    {
+      "method": "vpg_no_base_revoke",
+      "ingest_ms_mean": 4.655982,
+      "ingest_ms_std": 1.622522899892633,
+      "query_ms_mean": 1.69987,
+      "query_ms_std": 0.3890247422722622,
+      "ingest_us_per_event": 1.5315730263157894,
+      "query_us_per_query": 0.6438901515151515,
+      "active_memories_mean": 1440,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 2260,
+      "write_time_llm_calls": 0
+    },
+    {
+      "method": "validity_propagation_graph",
+      "ingest_ms_mean": 4.046834,
+      "ingest_ms_std": 0.9551785991342142,
+      "query_ms_mean": 1.510054,
+      "query_ms_std": 0.22908450860763152,
+      "ingest_us_per_event": 1.331195394736842,
+      "query_us_per_query": 0.5719901515151515,
+      "active_memories_mean": 1320,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 2140,
+      "write_time_llm_calls": 0
+    },
+    {
+      "method": "broad_invalidation",
+      "ingest_ms_mean": 3.126762,
+      "ingest_ms_std": 0.9601454687473144,
+      "query_ms_mean": 1.31616,
+      "query_ms_std": 0.20880509189193638,
+      "ingest_us_per_event": 1.0285401315789473,
+      "query_us_per_query": 0.49854545454545457,
+      "active_memories_mean": 940,
+      "total_memories_mean": 3040,
+      "answered_queries_mean": 1820,
+      "write_time_llm_calls": 0
+    }
+  ]
+}

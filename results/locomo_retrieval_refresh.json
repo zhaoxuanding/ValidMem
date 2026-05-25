@@ -1,0 +1,104 @@
+{
+  "dataset": "external\\locomo\\locomo10.json",
+  "k": 5,
+  "conversations": 10,
+  "total_observations": 2541,
+  "total_qas": 1542,
+  "evaluated_qas": 1542,
+  "methods": [
+    {
+      "method": "raw_amem",
+      "summary": {
+        "instances": 1542,
+        "recall_any": 0.6141374837872893,
+        "recall_fraction": 0.5297740412440572,
+        "mrr": 0.4718331171638565,
+        "stale_recall": 0.17431906614785994
+      },
+      "by_category": {
+        "1": {
+          "instances": 282,
+          "recall_any": 0.6737588652482269,
+          "recall_fraction": 0.39658627366699956,
+          "mrr": 0.4462765957446808,
+          "stale_recall": 0.2801418439716312
+        },
+        "2": {
+          "instances": 321,
+          "recall_any": 0.7071651090342679,
+          "recall_fraction": 0.6575804776739357,
+          "mrr": 0.5927829698857736,
+          "stale_recall": 0.1588785046728972
+        },
+        "3": {
+          "instances": 96,
+          "recall_any": 0.3958333333333333,
+          "recall_fraction": 0.2985164141414141,
+          "mrr": 0.2659722222222222,
+          "stale_recall": 0.17708333333333334
+        },
+        "4": {
+          "instances": 841,
+          "recall_any": 0.5838287752675386,
+          "recall_fraction": 0.5521204914783987,
+          "mrr": 0.45826397146254455,
+          "stale_recall": 0.14482758620689654
+        },
+        "5": {
+          "instances": 2,
+          "recall_any": 0.5,
+          "recall_fraction": 0.5,
+          "mrr": 0.25,
+          "stale_recall": 0.0
+        }
+      }
+    },
+    {
+      "method": "amem_recency_weighted",
+      "summary": {
+        "instances": 1542,
+        "recall_any": 0.5920881971465629,
+        "recall_fraction": 0.5103198177042306,
+        "mrr": 0.3843709468223087,
+        "stale_recall": 0.13670557717250326
+      },
+      "by_category": {
+        "1": {
+          "instances": 282,
+          "recall_any": 0.624113475177305,
+          "recall_fraction": 0.3599488763913044,
+          "mrr": 0.374822695035461,
+          "stale_recall": 0.22836879432624116
+        },
+        "2": {
+          "instances": 321,
+          "recall_any": 0.6884735202492211,
+          "recall_fraction": 0.6378504672897196,
+          "mrr": 0.4598130841121495,
+          "stale_recall": 0.12087227414330219
+        },
+        "3": {
+          "instances": 96,
+          "recall_any": 0.3958333333333333,
+          "recall_fraction": 0.29678030303030306,
+          "mrr": 0.2111111111111111,
+          "stale_recall": 0.15
+        },
+        "4": {
+          "instances": 841,
+          "recall_any": 0.5671819262782402,
+          "recall_fraction": 0.536464526357511,
+          "mrr": 0.3791716210860087,
+          "stale_recall": 0.110820451843044
+        },
+        "5": {
+          "instances": 2,
+          "recall_any": 0.5,
+          "recall_fraction": 0.5,
+          "mrr": 0.125,
+          "stale_recall": 0.0
+        }
+      }
+    }
+  ]
+}

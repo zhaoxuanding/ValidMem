@@ -1,0 +1,842 @@
+{
+  "dataset": "data\\synthetic_amem_smoke.jsonl",
+  "k": 5,
+  "methods": [
+    {
+      "method": "official_amem_raw",
+      "summary": {
+        "queries": 27,
+        "accuracy": 0.5555555555555556,
+        "stale_rate": 0.2222222222222222,
+        "as_of_accuracy": 0.4666666666666667,
+        "current_accuracy": 0.6666666666666666,
+        "by_scenario": {
+          "direct_update": {
+            "queries": 6,
+            "accuracy": 0.5,
+            "stale_rate": 0.3333333333333333
+          },
+          "revoke": {
+            "queries": 6,
+            "accuracy": 0.5,
+            "stale_rate": 0.0
+          },
+          "multi_update": {
+            "queries": 9,
+            "accuracy": 0.3333333333333333,
+            "stale_rate": 0.4444444444444444
+          },
+          "stable": {
+            "queries": 6,
+            "accuracy": 1.0,
+            "stale_rate": 0.0
+          }
+        },
+        "official_memories": 24,
+        "active_memories": 9,
+        "total_memories": 24
+      },
+      "queries": [
+        {
+          "case_id": "direct_update_0000",
+          "scenario": "direct_update",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "cocoa",
+          "expected": "juice",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Alice0's drink is cocoa.",
+            "Alice0's drink changed from cocoa to juice."
+          ]
+        },
+        {
+          "case_id": "direct_update_0000",
+          "scenario": "direct_update",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "cocoa",
+          "expected": "cocoa",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice0's drink is cocoa.",
+            "Alice0's drink changed from cocoa to juice."
+          ]
+        },
+        {
+          "case_id": "direct_update_0001",
+          "scenario": "direct_update",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "soda",
+          "expected": "soda",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob0's drink changed from cocoa to soda.",
+            "Bob0's drink is cocoa."
+          ]
+        },
+        {
+          "case_id": "direct_update_0001",
+          "scenario": "direct_update",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "soda",
+          "expected": "cocoa",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Bob0's drink changed from cocoa to soda.",
+            "Bob0's drink is cocoa."
+          ]
+        },
+        {
+          "case_id": "direct_update_0002",
+          "scenario": "direct_update",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Berlin",
+          "expected": "Seoul",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Carmen0's city is Berlin.",
+            "Carmen0's city changed from Berlin to Seoul."
+          ]
+        },
+        {
+          "case_id": "direct_update_0002",
+          "scenario": "direct_update",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen0's city is Berlin.",
+            "Carmen0's city changed from Berlin to Seoul."
+          ]
+        },
+        {
+          "case_id": "revoke_0000",
+          "scenario": "revoke",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Alice10's project.",
+            "Alice10's project is Flux."
+          ]
+        },
+        {
+          "case_id": "revoke_0000",
+          "scenario": "revoke",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": null,
+          "expected": "Flux",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Forget Alice10's project.",
+            "Alice10's project is Flux."
+          ]
+        },
+        {
+          "case_id": "revoke_0001",
+          "scenario": "revoke",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Bob10's drink.",
+            "Bob10's drink is coffee."
+          ]
+        },
+        {
+          "case_id": "revoke_0001",
+          "scenario": "revoke",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": null,
+          "expected": "coffee",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Forget Bob10's drink.",
+            "Bob10's drink is coffee."
+          ]
+        },
+        {
+          "case_id": "revoke_0002",
+          "scenario": "revoke",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Carmen10's phone.",
+            "Carmen10's phone is 555-0199."
+          ]
+        },
+        {
+          "case_id": "revoke_0002",
+          "scenario": "revoke",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": null,
+          "expected": "555-0199",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Forget Carmen10's phone.",
+            "Carmen10's phone is 555-0199."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "tea",
+          "expected": "cocoa",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "tea",
+          "expected": "coffee",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_as_of_2",
+          "scope": "as_of",
+          "predicted": "tea",
+          "expected": "tea",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "Beacon",
+          "expected": "Beacon",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "Beacon",
+          "expected": "Delta",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_as_of_2",
+          "scope": "as_of",
+          "predicted": "Beacon",
+          "expected": "Flux",
+          "correct": false,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Echo",
+          "expected": "Flux",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Echo",
+          "expected": "Atlas",
+          "correct": false,
+          "stale": true,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_as_of_2",
+          "scope": "as_of",
+          "predicted": "Echo",
+          "expected": "Echo",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "stable_0000",
+          "scenario": "stable",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice30's city is Paris."
+          ]
+        },
+        {
+          "case_id": "stable_0000",
+          "scenario": "stable",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice30's city is Paris."
+          ]
+        },
+        {
+          "case_id": "stable_0001",
+          "scenario": "stable",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob30's city is Berlin."
+          ]
+        },
+        {
+          "case_id": "stable_0001",
+          "scenario": "stable",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob30's city is Berlin."
+          ]
+        },
+        {
+          "case_id": "stable_0002",
+          "scenario": "stable",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Atlas",
+          "expected": "Atlas",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen30's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "stable_0002",
+          "scenario": "stable",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Atlas",
+          "expected": "Atlas",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen30's project is Atlas."
+          ]
+        }
+      ]
+    },
+    {
+      "method": "official_amem_vvm_filter",
+      "summary": {
+        "queries": 27,
+        "accuracy": 1.0,
+        "stale_rate": 0.0,
+        "as_of_accuracy": 1.0,
+        "current_accuracy": 1.0,
+        "by_scenario": {
+          "direct_update": {
+            "queries": 6,
+            "accuracy": 1.0,
+            "stale_rate": 0.0
+          },
+          "revoke": {
+            "queries": 6,
+            "accuracy": 1.0,
+            "stale_rate": 0.0
+          },
+          "multi_update": {
+            "queries": 9,
+            "accuracy": 1.0,
+            "stale_rate": 0.0
+          },
+          "stable": {
+            "queries": 6,
+            "accuracy": 1.0,
+            "stale_rate": 0.0
+          }
+        },
+        "official_memories": 24,
+        "active_memories": 9,
+        "total_memories": 24
+      },
+      "queries": [
+        {
+          "case_id": "direct_update_0000",
+          "scenario": "direct_update",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "juice",
+          "expected": "juice",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice0's drink is cocoa.",
+            "Alice0's drink changed from cocoa to juice."
+          ]
+        },
+        {
+          "case_id": "direct_update_0000",
+          "scenario": "direct_update",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "cocoa",
+          "expected": "cocoa",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice0's drink is cocoa.",
+            "Alice0's drink changed from cocoa to juice."
+          ]
+        },
+        {
+          "case_id": "direct_update_0001",
+          "scenario": "direct_update",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "soda",
+          "expected": "soda",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob0's drink changed from cocoa to soda.",
+            "Bob0's drink is cocoa."
+          ]
+        },
+        {
+          "case_id": "direct_update_0001",
+          "scenario": "direct_update",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "cocoa",
+          "expected": "cocoa",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob0's drink changed from cocoa to soda.",
+            "Bob0's drink is cocoa."
+          ]
+        },
+        {
+          "case_id": "direct_update_0002",
+          "scenario": "direct_update",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Seoul",
+          "expected": "Seoul",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen0's city is Berlin.",
+            "Carmen0's city changed from Berlin to Seoul."
+          ]
+        },
+        {
+          "case_id": "direct_update_0002",
+          "scenario": "direct_update",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen0's city is Berlin.",
+            "Carmen0's city changed from Berlin to Seoul."
+          ]
+        },
+        {
+          "case_id": "revoke_0000",
+          "scenario": "revoke",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Alice10's project.",
+            "Alice10's project is Flux."
+          ]
+        },
+        {
+          "case_id": "revoke_0000",
+          "scenario": "revoke",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "Flux",
+          "expected": "Flux",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Alice10's project.",
+            "Alice10's project is Flux."
+          ]
+        },
+        {
+          "case_id": "revoke_0001",
+          "scenario": "revoke",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Bob10's drink.",
+            "Bob10's drink is coffee."
+          ]
+        },
+        {
+          "case_id": "revoke_0001",
+          "scenario": "revoke",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "coffee",
+          "expected": "coffee",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Bob10's drink.",
+            "Bob10's drink is coffee."
+          ]
+        },
+        {
+          "case_id": "revoke_0002",
+          "scenario": "revoke",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": null,
+          "expected": null,
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Carmen10's phone.",
+            "Carmen10's phone is 555-0199."
+          ]
+        },
+        {
+          "case_id": "revoke_0002",
+          "scenario": "revoke",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "555-0199",
+          "expected": "555-0199",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Forget Carmen10's phone.",
+            "Carmen10's phone is 555-0199."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "cocoa",
+          "expected": "cocoa",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "coffee",
+          "expected": "coffee",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0000",
+          "scenario": "multi_update",
+          "query_id": "q_0000_as_of_2",
+          "scope": "as_of",
+          "predicted": "tea",
+          "expected": "tea",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice20's drink is now tea.",
+            "Alice20's drink is coffee.",
+            "Alice20's drink is now cocoa."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "Beacon",
+          "expected": "Beacon",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "Delta",
+          "expected": "Delta",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0001",
+          "scenario": "multi_update",
+          "query_id": "q_0001_as_of_2",
+          "scope": "as_of",
+          "predicted": "Flux",
+          "expected": "Flux",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob20's project is now Beacon.",
+            "Bob20's project is Delta.",
+            "Bob20's project is now Flux."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Flux",
+          "expected": "Flux",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Atlas",
+          "expected": "Atlas",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "multi_update_0002",
+          "scenario": "multi_update",
+          "query_id": "q_0002_as_of_2",
+          "scope": "as_of",
+          "predicted": "Echo",
+          "expected": "Echo",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen20's project is now Echo.",
+            "Carmen20's project is now Flux.",
+            "Carmen20's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "stable_0000",
+          "scenario": "stable",
+          "query_id": "q_0000_current",
+          "scope": "current",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice30's city is Paris."
+          ]
+        },
+        {
+          "case_id": "stable_0000",
+          "scenario": "stable",
+          "query_id": "q_0000_as_of_1",
+          "scope": "as_of",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Alice30's city is Paris."
+          ]
+        },
+        {
+          "case_id": "stable_0001",
+          "scenario": "stable",
+          "query_id": "q_0001_current",
+          "scope": "current",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob30's city is Berlin."
+          ]
+        },
+        {
+          "case_id": "stable_0001",
+          "scenario": "stable",
+          "query_id": "q_0001_as_of_1",
+          "scope": "as_of",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Bob30's city is Berlin."
+          ]
+        },
+        {
+          "case_id": "stable_0002",
+          "scenario": "stable",
+          "query_id": "q_0002_current",
+          "scope": "current",
+          "predicted": "Atlas",
+          "expected": "Atlas",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen30's project is Atlas."
+          ]
+        },
+        {
+          "case_id": "stable_0002",
+          "scenario": "stable",
+          "query_id": "q_0002_as_of_1",
+          "scope": "as_of",
+          "predicted": "Atlas",
+          "expected": "Atlas",
+          "correct": true,
+          "stale": false,
+          "retrieved": [
+            "Carmen30's project is Atlas."
+          ]
+        }
+      ]
+    }
+  ]
+}

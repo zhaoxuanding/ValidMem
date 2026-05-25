@@ -1,0 +1,182 @@
+{
+  "dataset": "data\\synthetic_updates.jsonl",
+  "methods": [
+    {
+      "method": "append_only",
+      "summary": {
+        "queries": 5,
+        "accuracy": 0.4,
+        "stale_rate": 0.6,
+        "as_of_accuracy": 1.0,
+        "current_accuracy": 0.0,
+        "active_memories": 6,
+        "total_memories": 6
+      },
+      "queries": [
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1",
+          "predicted": "Paris",
+          "expected": "Berlin",
+          "scope": "current",
+          "correct": false,
+          "stale": true
+        },
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1_history",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "scope": "as_of",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2",
+          "predicted": "tea",
+          "expected": "coffee",
+          "scope": "current",
+          "correct": false,
+          "stale": true
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2_history",
+          "predicted": "tea",
+          "expected": "tea",
+          "scope": "as_of",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "revoked_phone",
+          "query_id": "q3",
+          "predicted": "555-0101",
+          "expected": null,
+          "scope": "current",
+          "correct": false,
+          "stale": true
+        }
+      ]
+    },
+    {
+      "method": "latest_only",
+      "summary": {
+        "queries": 5,
+        "accuracy": 0.6,
+        "stale_rate": 0.0,
+        "as_of_accuracy": 0.0,
+        "current_accuracy": 1.0,
+        "active_memories": 2,
+        "total_memories": 6
+      },
+      "queries": [
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1_history",
+          "predicted": "Berlin",
+          "expected": "Paris",
+          "scope": "as_of",
+          "correct": false,
+          "stale": false
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2",
+          "predicted": "coffee",
+          "expected": "coffee",
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2_history",
+          "predicted": "coffee",
+          "expected": "tea",
+          "scope": "as_of",
+          "correct": false,
+          "stale": false
+        },
+        {
+          "case_id": "revoked_phone",
+          "query_id": "q3",
+          "predicted": null,
+          "expected": null,
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        }
+      ]
+    },
+    {
+      "method": "versioned",
+      "summary": {
+        "queries": 5,
+        "accuracy": 1.0,
+        "stale_rate": 0.0,
+        "as_of_accuracy": 1.0,
+        "current_accuracy": 1.0,
+        "active_memories": 2,
+        "total_memories": 6
+      },
+      "queries": [
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1",
+          "predicted": "Berlin",
+          "expected": "Berlin",
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "direct_update_city",
+          "query_id": "q1_history",
+          "predicted": "Paris",
+          "expected": "Paris",
+          "scope": "as_of",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2",
+          "predicted": "coffee",
+          "expected": "coffee",
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "preference_change",
+          "query_id": "q2_history",
+          "predicted": "tea",
+          "expected": "tea",
+          "scope": "as_of",
+          "correct": true,
+          "stale": false
+        },
+        {
+          "case_id": "revoked_phone",
+          "query_id": "q3",
+          "predicted": null,
+          "expected": null,
+          "scope": "current",
+          "correct": true,
+          "stale": false
+        }
+      ]
+    }
+  ]
+}
